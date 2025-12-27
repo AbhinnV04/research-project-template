@@ -1,0 +1,6 @@
+# Hypothesis:
+# Intraday noise inflates short-window volatility
+
+rolling_window: 30
+threshold: 0.80
+use_overnight: false
